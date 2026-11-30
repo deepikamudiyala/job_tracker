@@ -95,32 +95,14 @@ job-tracker/
   PLAN.md
 ```
 
-## Build order (about 2 weeks, ~1.5 hrs per day alongside DSA)
-1. **Setup:** new repo, virtual environment, `.gitignore`, folder structure
-2. **Models:** `companies` and `applications` tables in SQLAlchemy
-3. **Companies endpoints:** POST and GET
-4. **Applications CRUD:** all five endpoints
-5. **Filters and stats**
-6. **Error handling and validation:** 404s, 422s, the status enum
-7. **README:** how to run it, the endpoint list, an example request
-8. **Auth (v2):** register, login, JWT, protect the routes
-9. **Tests, then deploy (v3)**
+##Roadmap
+1.Setup: new repo, virtual environment, .gitignore, folder structure
+2.Models: companies and applications tables in SQLAlchemy
+3.Companies endpoints: POST and GET
+4.Applications CRUD: all five endpoints
+5.Filters and stats
+6.Error handling and validation: 404s, 422s, the status enum
+7.README: how to run it, the endpoint list, an example request
+8.Auth (v2): register, login, JWT, protect the routes
+9.Tests, then deploy (v3)
 
-## Resume line (draft, fill in when done)
-> **Job Tracker API** | FastAPI, SQLAlchemy, SQLite/PostgreSQL, JWT
-> - Built a REST API with [N] endpoints to track applications across [N] related tables, with status filtering and aggregate stats.
-> - Implemented JWT authentication and request validation with Pydantic; deployed with a live link.
-
-## Definition of done
-- [ ] All v1 endpoints work and are tested in `/docs`
-- [ ] README explains how to run it in under 5 steps
-- [ ] Pushed to GitHub with clean commits
-- [ ] Deployed with a live URL
-- [ ] I can explain every part of it in an interview
-
-## My additions
-(Write your own ideas here.)
-
--
--
--
