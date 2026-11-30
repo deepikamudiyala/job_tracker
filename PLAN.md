@@ -95,7 +95,7 @@ job-tracker/
   PLAN.md
 ```
 
-##Roadmap
+Roadmap
 1.Setup: new repo, virtual environment, .gitignore, folder structure
 2.Models: companies and applications tables in SQLAlchemy
 3.Companies endpoints: POST and GET
